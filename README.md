@@ -14,7 +14,7 @@ ThunderVPN 是一款跨平台的网络加速客户端，支持安卓、Windows �
 
 ## 下载
 
-<!-- REPLACEABLE-LINKS:BEGIN 安装包下载链接只写在这一段。换镜像或换域名时，只改这里。 -->
+<!-- REPLACEABLE-LINKS:BEGIN 安装包下载链接只写在这一段。 -->
 
 **首选：GitHub Releases** — 打开 [Releases 页面](https://github.com/ThunderVPN/ThunderVPN/releases/latest)，在 Assets 里下载对应平台的文件：
 
@@ -24,8 +24,6 @@ ThunderVPN 是一款跨平台的网络加速客户端，支持安卓、Windows �
 | 安卓 | [ThunderVPN-Android.apk](https://github.com/ThunderVPN/ThunderVPN/releases/latest/download/ThunderVPN-Android.apk) | Android 5.0 及以上 |
 | Mac | [ThunderVPN-macOS.pkg](https://github.com/ThunderVPN/ThunderVPN/releases/latest/download/ThunderVPN-macOS.pkg) | macOS 13 及以上；是否支持 Intel 芯片见 Releases 页面说明 |
 | iPhone | 即将上线 App Store | — |
-
-<!-- 镜像上线后恢复这一行：**备用镜像**：GitHub 下载慢或打不开时，使用 [下载镜像]({{MIRROR_URL}})。 -->
 
 <!-- REPLACEABLE-LINKS:END -->
 
@@ -48,8 +46,6 @@ shasum -a 256 ~/Downloads/ThunderVPN-macOS.pkg
 ```
 
 **安卓**：手机上不方便算校验值时，可以先把 APK 下载到电脑上，按上面的方法核对，再传到手机安装。
-
-<!-- 镜像上线后恢复这一行：从镜像下载的文件名可能带版本号（例如 `ThunderAcc-6.2.1-windows-x64-setup.exe`），校验值与 Releases 中同平台的文件相同。 -->
 
 ## 安装教程
 
